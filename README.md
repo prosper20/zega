@@ -2,12 +2,14 @@
 
 **Report it. Track it. Resolve it.**
 
+![ZEGA landing page](docs/readme/home-desktop.png)
+
 ZEGA is a university services and maintenance request platform. Students and staff report faults
 (a broken socket, a leaking pipe, a dead projector), maintenance officers work them on a board, and
 administrators assign, monitor and report on every request. It replaces phone calls, paper forms
 and WhatsApp messages, which lose requests and leave no record of who did what.
 
-Live: <https://zega-ms.vercel.app> · API reference: [`/api/docs`](https://zega-ms.vercel.app/api/docs)
+**Live demo:** <https://zega-ms.vercel.app> (one-click demo logins for every role, see [Demo accounts](#demo-accounts)) · **API reference:** [`/api/docs`](https://zega-ms.vercel.app/api/docs)
 
 ## What it does
 
@@ -31,6 +33,24 @@ Engineering highlights:
   unconfirmed fixes.
 - **Mobile first where it matters:** bottom tab bar, cards instead of tables, bottom sheets, 44pt
   touch targets.
+
+## Screenshots
+
+| Administrator dashboard | All requests (filters, bulk actions) |
+| --- | --- |
+| ![Admin dashboard](docs/readme/admin-dashboard.png) | ![All requests](docs/readme/admin-requests.png) |
+| **Officer work-order board** | **Guided report form** |
+| ![Work-order board](docs/readme/officer-board.png) | ![Report an issue](docs/readme/student-new-request.png) |
+| **Reports (PDF/CSV export)** | **Tamper-evident audit trail** |
+| ![Reports](docs/readme/admin-reports.png) | ![Audit trail](docs/readme/admin-audit.png) |
+
+Mobile:
+
+| Landing | Officer board | Report an issue |
+| --- | --- | --- |
+| <img src="docs/readme/home-mobile.png" width="240" alt="Landing on mobile"> | <img src="docs/readme/officer-mobile-board.png" width="240" alt="Work orders on mobile"> | <img src="docs/readme/student-mobile-new.png" width="240" alt="Report form on mobile"> |
+
+Screens show seeded demo data.
 
 ## Stack
 
@@ -141,3 +161,7 @@ docs/                  architecture, database, deployment, API exports
 ## Licence
 
 MIT. The dashboard shell is based on Studio Admin (MIT).
+
+## Author
+
+Built by [Bobson Prosper Paebi](https://github.com/prosper20) · [Portfolio](https://bubstack-dev.vercel.app)
